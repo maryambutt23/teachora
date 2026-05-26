@@ -1,0 +1,264 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  background: linear-gradient(
+    180deg,
+    #0f172a,
+    #111827
+  );
+
+  padding: 20px;
+
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+
+  border-right: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow: 5px 0 25px rgba(0,0,0,0.35);
+}
+
+/* =========================
+   TOP
+========================= */
+
+.sidebar-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+
+  color: white;
+
+  font-size: 28px;
+
+  font-weight: 700;
+}
+
+.logo span {
+  color: #3b82f6;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.sidebar-links {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+/* LINK */
+
+.sidebar-links a {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  color: #cbd5e1;
+
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+/* ICON */
+
+.sidebar-links a svg {
+  font-size: 18px;
+}
+
+/* HOVER */
+
+.sidebar-links a:hover {
+
+  background: rgba(59,130,246,0.15);
+
+  color: white;
+
+  transform: translateX(5px);
+}
+
+/* ACTIVE */
+
+.sidebar-links .active {
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  color: white;
+
+  box-shadow: 0 8px 20px rgba(37,99,235,0.35);
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+
+.logout-btn {
+
+  margin-top: 20px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  background: #ef4444;
+
+  color: white;
+
+  font-weight: 600;
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+
+  background: #dc2626;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn {
+
+  display: none;
+
+  position: fixed;
+
+  top: 15px;
+  left: 15px;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  color: white;
+
+  font-size: 20px;
+
+  border: none;
+
+  cursor: pointer;
+
+  z-index: 2000;
+}
+
+/* =========================
+   CLOSE BUTTON
+========================= */
+
+.close-btn {
+
+  display: none;
+
+  background: transparent;
+
+  border: none;
+
+  color: white;
+
+  font-size: 24px;
+
+  cursor: pointer;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0,0,0,0.5);
+
+  z-index: 999;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .sidebar {
+
+    left: -260px;
+
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+
+  .menu-btn {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+  }
+
+  .close-btn {
+    display: block;
+  }
+
+  .app-content {
+
+    margin-left: 0;
+
+    width: 100%;
+
+    padding: 85px 20px 20px;
+  }
+}

@@ -1,0 +1,134 @@
+.teachers-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: transparent;
+}
+
+/* HEADER SECTION */
+.teachers-header {
+  margin-bottom: 25px;
+}
+
+.teachers-header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.teachers-header p {
+  color: #cbd5e1;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* =========================
+   FILTER SECTION (UDEMY STYLE)
+========================= */
+
+.filters-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  padding: 15px;
+  border-radius: 16px;
+
+  backdrop-filter: blur(12px);
+
+  margin-bottom: 25px;
+}
+
+/* SEARCH INPUT */
+.filters-section input {
+  flex: 2;
+  min-width: 220px;
+
+  padding: 12px 14px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.05);
+
+  color: white;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.filters-section input::placeholder {
+  color: #94a3b8;
+}
+
+.filters-section input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59,130,246,0.3);
+}
+
+/* DROPDOWNS */
+.filters-section select {
+  flex: 1;
+  min-width: 160px;
+
+  padding: 12px 14px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.05);
+
+  color: white;
+  outline: none;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filters-section select option {
+  background: #111827;
+  color: white;
+}
+
+.filters-section select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59,130,246,0.3);
+}
+
+/* =========================
+   GRID (COURSES STYLE MATCH)
+========================= */
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* CARD WRAPPER */
+.teachers-grid > div {
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 16px;
+}
+
+.teachers-grid > div:hover {
+  transform: translateY(-6px);
+}
+
+/* OPTIONAL: if TeacherCard is plain */
+.teacher-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 16px;
+  padding: 18px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+  transition: 0.3s;
+}
+
+.teacher-card:hover {
+  border-color: rgba(59,130,246,0.4);
+}
